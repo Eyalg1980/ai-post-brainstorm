@@ -1,6 +1,83 @@
 {
   "days": [
     {
+      "date": "2026-11-29",
+      "dateLabel": "יום ראשון, 29 בנובמבר",
+      "ideas": [
+        {
+          "id": "2026-11-29-1",
+          "pillar": "Figma Weave",
+          "color": "#FF6B5E",
+          "me": null,
+          "hook": "פיגמה פתחה את Weave לקהילה. כל תהליך AI שבנית על הקנבס אפשר עכשיו לפרסם כתבנית ציבורית, בדיוק כמו קובץ קהילה רגיל.",
+          "angle": "הפוסט הרשמי של פיגמה, Connecting Figma and Weave, מראה איך זה עובד: פותחים את תפריט השיתוף, בוחרים Publish to Figma Community, מוסיפים תיאור ותמונה ממוזערת, והתהליך שלך (node based workflow) זמין לכל אחד להריץ ולהתאים. הדוגמה שהם נותנים היא לוקליזציה: לייאאוט מותג אחד בפיגמה, מחובר לקובץ CSV עם תרגומים, מייצר גרסה מקומית לכל שוק אוטומטית. בנוסף, ב-Config הציגו Figma node, חיבור חי בין פריים בפיגמה דיזיין לקנבס Weave, כך שעריכה בפריים מתעדכנת מיידית בתהליך. התכונה הזאת עוד לא יצאה, מתוכננת לקיץ.",
+          "why": "למה עכשיו: זה הרגע שבו Weave הופך מכלי אישי לתשתית משותפת. מי שבונה תהליך AI טוב לא שומר אותו לעצמו, הוא הופך אותו לתבנית שכל הצוות מריץ בלחיצה אחת.",
+          "srcUrl": "https://www.figma.com/blog/connecting-figma-and-weave/",
+          "srcLabel": "Figma Blog, Connecting Figma and Weave",
+          "srcDate": "11.2026",
+          "prompts": {
+            "image": "Flat editorial vector illustration, deep navy #0D1533 background, coral #F7636B and warm yellow #FFE94A accents, thin dashed outlines, generous negative space, no gradients, no text. One glowing design frame at the center splitting into a row of smaller identical frames trailing to the right, each tinted a slightly different accent hue, connected by thin dashed lines like a workflow diagram, 1:1",
+            "video": "Flat editorial vector illustration, deep navy #0D1533 background, coral #F7636B and warm yellow #FFE94A accents, thin dashed outlines, no gradients, no text. A single glowing design frame on the left pulses once, then a thin dashed line draws rightward and spawns a row of identical frames each tinting a different accent color one after another, like a template multiplying across a shared canvas, 9:16, 8 seconds"
+          },
+          "used": false
+        },
+        {
+          "id": "2026-11-29-2",
+          "pillar": "UX + AI",
+          "color": "#7B61FF",
+          "me": null,
+          "hook": "גוגל בנו קובץ markdown אחד שמחזיק את כל מערכת העיצוב שלך ועובר בין כלים. פיגמה כבר שם, גוגל רק הגיעו.",
+          "angle": "גוגל לאבס עדכנו את Stitch עם קנבס AI-native חדש: מתארים מטרה עסקית בטקסט וה-text to UI מייצר קונספט ממשק ברמת פיגומה גבוהה בלי לעבור דרך וויירפריים. סוכן עיצוב ו-Agent manager עוקבים אחרי כמה כיווני עיצוב במקביל, ואפשר לבקש שינויים או ביקורת בקול. החלק המעניין ביותר הוא DESIGN.md, פורמט markdown ששואב מערכת עיצוב מ-URL או קובץ קיים ומעביר אותה בין פרויקטים ובין כלים, בתוספת שרת MCP ו-SDK שמחברים את Stitch לכלי פיתוח חיצוניים.",
+          "why": "למה עכשיו: DESIGN.md זה בדיוק ה-SKILL.md שאני מלמד בקורסים, רק בגרסת מערכת עיצוב. זה לא סיפור על פיגמה מול גוגל, זה הוכחה שכל התעשייה מתכנסת לאותו רעיון: הכללים שלך גרים בקובץ אחד נייד, לא בפרומפט חד פעמי.",
+          "srcUrl": "https://www.streetinsider.com/Basic+Content/Google+Labs+updates+Stitch+with+AI-native+design+canvas/26183554.html",
+          "srcLabel": "StreetInsider, Google Labs updates Stitch with AI-native design canvas",
+          "srcDate": "11.2026",
+          "prompts": {
+            "image": "Flat editorial vector illustration, deep navy #0D1533 background, coral #F7636B and warm yellow #FFE94A accents, thin dashed outlines, generous negative space, no gradients, no text. Two separate dashed-outline canvas panels side by side, one tinted coral and one tinted yellow, each with small UI-block shapes floating inside it, both connected to one shared small document icon hovering between them with a thin dashed line to each, 1:1",
+            "video": "Flat editorial vector illustration, deep navy #0D1533 background, coral #F7636B and warm yellow #FFE94A accents, thin dashed outlines, no gradients, no text. Two dashed canvas panels sit apart, a small glowing document icon appears between them and thin dashed lines draw out to connect to both panels at once, each panel's UI blocks rearranging slightly as the connection completes, 9:16, 8 seconds"
+          },
+          "used": false
+        },
+        {
+          "id": "2026-11-29-3",
+          "pillar": "הוראה והכשרה של AI",
+          "color": "#2BB3A3",
+          "me": "מאחורי הקלעים שלך: השאלה שתלמיד שאל בקורס מיישם AI ואוטומציה",
+          "hook": "תלמיד בקורס מיישם AI שאל אותי שבוע שעבר: אם Claude כותב את כל התוכן, בשביל מה אני עוד פה. לא היה לי מספר להראות לו. עכשיו יש.",
+          "angle": "פורמט: מהכיתה לשטח. התלמיד ראה כמה מהר AI מייצר חומרי הדרכה שלמים ושאל את השאלה הכי כנה שיש. עניתי אינטואיטיבית: אתה הופך להיות מי שמחליט מה שווה לייצר, לא מי שמייצר. השבוע מחקר של RedThread Research נתן למה שאמרתי מסגרת מספרית: קטלוג של 44 פעולות שצוותי L&D יכולים לקחת ברגע שה-AI מוזיל את ייצור התוכן, פרוסות על פני כיוון, חוויית לומד, תפעול וממשל, טכנולוגיה ונתונים, ויישור עם בעלי עניין. 22 מתוך ה-44 אפשר להתחיל בלי שום תשתית קודמת. דני ג'ונסון, שותפת המחקר, מנסחת את זה חד: אם הערך של ה-L&D הוא הדבר ש-AI כבר יודע להעתיק, לתפקיד יש בעיה.",
+          "why": "למה עכשיו: זה בדיוק מה שאני מלמד בקורס, המעבר מאנשי דף עבודה לאנשים ששואלים מה בכלל שווה לבנות. עכשיו יש לי קטלוג מצוטט להניח על השולחן במקום תשובה אינטואיטיבית.",
+          "srcUrl": "https://investorshangout.com/ai-forces-learning-teams-to-redefine-their-core-job-543478-/",
+          "srcLabel": "Investors Hangout / RedThread Research, מחקר על תפקיד ה-L&D בעידן ה-AI",
+          "srcDate": "19.11",
+          "prompts": {
+            "image": "Claymation stop-motion style, handcrafted plasticine, visible fingerprints in clay, cream studio background, coral yellow and teal palette, soft studio lighting, shallow depth of field. A small clay figure of a student sits at a classroom desk raising a clay hand, while a tiny clay robot figure on the desk is busy stacking a pile of small identical clay note cards, the student instead holds one larger unique clay card apart from the pile, 1:1",
+            "video": "Claymation stop-motion style, handcrafted plasticine, visible fingerprints in clay, cream studio background, coral yellow and teal palette, soft studio lighting, shallow depth of field. The tiny clay robot keeps stacking identical note cards faster and faster into a tall pile, then the clay student reaches past the pile and picks up one different card, turning it over thoughtfully in their clay hands, 9:16, 8 seconds"
+          },
+          "used": false
+        }
+      ],
+      "articles": [
+        {
+          "title": "RedThread: 44 פעולות ל-L&D בעידן ה-AI",
+          "desc": "קטלוג מבוסס מחקר של צעדים שצוותי הדרכה ארגוניים יכולים לקחת כבר עכשיו, כשה-AI הופך ייצור תוכן לזול.",
+          "meta": "RedThread Research · 19.11",
+          "url": "https://investorshangout.com/ai-forces-learning-teams-to-redefine-their-core-job-543478-/"
+        },
+        {
+          "title": "גוגל סטיץ' מקבל קנבס AI-native ו-DESIGN.md",
+          "desc": "עדכון שמביא סוכן עיצוב, פקודות קוליות, ופורמט markdown שמעביר מערכת עיצוב שלמה בין כלים.",
+          "meta": "StreetInsider · 11.2026",
+          "url": "https://www.streetinsider.com/Basic+Content/Google+Labs+updates+Stitch+with+AI-native+design+canvas/26183554.html"
+        },
+        {
+          "title": "איך משתפים תהליך Weave כתבנית קהילה בפיגמה",
+          "desc": "המדריך הרשמי של פיגמה: מפרסמים workflow בנוי על נודים ל-Figma Community, עם דוגמת לוקליזציה חיה.",
+          "meta": "Figma Blog · 11.2026",
+          "url": "https://www.figma.com/blog/connecting-figma-and-weave/"
+        }
+      ]
+    },
+    {
       "date": "2026-11-27",
       "dateLabel": "יום שישי, 27 בנובמבר",
       "ideas": [
