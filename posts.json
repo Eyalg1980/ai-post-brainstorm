@@ -1,6 +1,83 @@
 {
   "days": [
     {
+      "date": "2026-11-30",
+      "dateLabel": "יום שני, 30 בנובמבר",
+      "ideas": [
+        {
+          "id": "2026-11-30-1",
+          "pillar": "Figma Weave",
+          "color": "#FF6B5E",
+          "me": null,
+          "hook": "פיגמה הפכה היום את FigJam ללוח העבודה של סוכן הקוד שלך. לא עוד הדבקת צילום מסך של דיאגרמה בצ'אט, הסוכן כותב וקורא ישירות מהלוח.",
+          "angle": "ארבעה כלים חדשים ב-MCP של פיגמה: figma-use-figjam נותן לסוכן לקרוא ולכתוב על לוח FigJam, generate_diagram מורחב לדיאגרמות ארכיטקטורה ו-ERD, generate-project-plan הופך דוקים וקוד לשיחה לתוכנית חזותית, ו-get_figjam מחזיר לסוכן את הדיאגרמה וההחלטות שהצוות כתב בלוח. זרימת העבודה המוצעת: הסוכן חוקר ובונה דיאגרמת ארכיטקטורה על הלוח, הצוות משתף פעולה ומגיב לפני שורת קוד אחת, ואז הסוכן קורא את ההחלטות בחזרה וממשיך לממש. Claude Code, Cursor, Copilot ועוד כבר תומכים. הכותבת של פיגמה לא מסתירה את הסיכון: כל PR שסוכן כתב ומיזגנו בלי בדיקה אנושית מעמיקה מוסיף בלבול ומורכבות חבויה לקוד.",
+          "why": "זה בדיוק הזרימה שאני מלמד בשני המפגשים על Claude ו-MCP בקורס Weave, רק שעכשיו יש לה שם רשמי וכלים מוכנים במקום שאני מרכיב אותה ידנית מכלים נפרדים.",
+          "srcUrl": "https://www.figma.com/blog/figjam-your-coding-agents-whiteboard/",
+          "srcLabel": "Figma Blog",
+          "srcDate": "30.11",
+          "prompts": {
+            "image": "Flat editorial vector illustration, deep navy #0D1533 background, coral #F7636B and warm yellow #FFE94A accents, thin dashed outlines, generous negative space, no gradients, no text. A whiteboard grid with a small robot shaped cursor icon drawing connected boxes and arrows on it, a speech bubble with a checkmark hovering beside one box, 1:1",
+            "video": "Flat editorial vector illustration, deep navy #0D1533 background, coral #F7636B and warm yellow #FFE94A accents, thin dashed outlines, generous negative space, no gradients, no text. A small robot shaped cursor draws connected boxes and arrows across a whiteboard grid one by one, then a speech bubble with a checkmark appears beside the finished diagram, continuous smooth motion, no text, 9:16, 8 seconds"
+          },
+          "used": false
+        },
+        {
+          "id": "2026-11-30-2",
+          "pillar": "UX + AI",
+          "color": "#7B61FF",
+          "me": null,
+          "hook": "לעוזר ה-AI של פיגמה הייתה גישה לקנבס. מהיום יש לו גם גישה ל-FigJam ול-Slides.",
+          "angle": "זה נראה כמו עדכון טכני קטן, אבל זאת תזוזה בכל ההנחה מאחורי עוזרי AI בכלי עיצוב: לא עוד פיצ'ר שיושב בתוך מסמך אחד, אלא נוכחות שעוברת בין כל המשטחים שהצוות עובד בהם, מהסיעור מוחות בלוח ועד המצגת ללקוח. השאלה שעולה לכל מי שמעצב חוויית משתמש סביב עוזר AI: איך שומרים על אישיות אחת ועקבית לעוזר כשהוא מופיע בשלושה הקשרים שונים לגמרי, כל אחד עם ציפיות אחרות לטון ולמהירות.",
+          "why": "זה בדיוק הדפוס שחוזר כל חודש השנה: עוזר AI מתחיל בכלי אחד ואז מתפשט לכל הסביבה. שווה לעקוב אחרי זה כתבנית, לא כאירוע חד פעמי.",
+          "srcUrl": "https://www.figma.com/blog/figma-agent/",
+          "srcLabel": "Figma Blog",
+          "srcDate": "30.11",
+          "prompts": {
+            "image": "Flat editorial vector illustration, deep navy #0D1533 background, coral #F7636B and warm yellow #FFE94A accents, thin dashed outlines, generous negative space, no gradients, no text. One small geometric spark icon hovering above three different dashed outline panels side by side, a canvas panel, a sticky note board panel, and a slide panel, 1:1",
+            "video": "Flat editorial vector illustration, deep navy #0D1533 background, coral #F7636B and warm yellow #FFE94A accents, thin dashed outlines, generous negative space, no gradients, no text. A small geometric spark icon glides from above a canvas panel to a sticky note board panel to a slide panel, leaving a faint dashed trail behind it, continuous smooth motion, no text, 9:16, 8 seconds"
+          },
+          "used": false
+        },
+        {
+          "id": "2026-11-30-3",
+          "pillar": "הוראה והכשרה של AI",
+          "color": "#2BB3A3",
+          "me": "מאחורי הקלעים שלך: הקו המקווקו ששורד אצלך בכיתה",
+          "hook": "לפני שהייתה לה שם מקצועי, הקופסה המקווקוות הזאת כבר שינתה איך בונים אתרים. היום AI יכול לדלג מעליה ישר לממשק מוגמר, וזאת בדיוק הסיבה שאני לא מרשה לתלמידים לדלג.",
+          "angle": "פורמט: ביוגרפיה של אובייקט. ה-wireframe (שרטוט תיל) נולד כמונח שאול מאדריכלות והנדסה, ועבר לעיצוב דיגיטלי בתחילת שנות ה-2000 כשג'סי ג'יימס גארט פרסם את Elements of User Experience והפך את הקווים המקווקווים לשכבה רשמית בין ארכיטקטורת מידע לעיצוב ויזואלי. הוא ניצח במלחמה הראשונה שלו נגד מעצבים מתקופת הדפוס שראו בו בירוקרטיה מיותרת, כי הוא נתן לאנשי מוצר וללקוחות לאשר מבנה לפני שמשקיעים בצבע ובפונט. עכשיו הוא נלחם במלחמה שנייה: כלי AI יוצרי מסך קופצים ישר משורת טקסט למסך high-fidelity, בלי לעבור דרך השלד. אני עדיין עוצר את התלמידים בשלב המופשט, לא כי אני נגד AI, אלא כי השלד הוא בדיוק המקום שבו רואים את המחשבה לפני שהיא מתחפשת לעיצוב גמור.",
+          "why": "חדשות השבוע על FigJam שהופך ללוח שסוכני קוד קוראים וכותבים עליו ישירות, הרעיון הראשון היום, מוכיחות שהשלד המופשט הזה כבר לא נשאר כלי אנושי בלבד, הוא הופך לארטיפקט שגם מכונות קוראות. זה בדיוק הרגע ללמד את זה מחדש.",
+          "srcUrl": "https://lab.simplaux.com/jb-weave/",
+          "srcLabel": "חומרי קורס Figma Weave, John Bryce",
+          "srcDate": "30.11",
+          "prompts": {
+            "image": "Claymation stop-motion style, handcrafted plasticine, visible fingerprints in clay, cream studio background, coral yellow and teal palette, soft studio lighting, shallow depth of field. A small clay skeleton frame of a webpage, simple dashed clay boxes and lines standing upright like a tiny architectural model, a clay hand reaching toward it but stopping just before touching, 1:1",
+            "video": "Claymation stop-motion style, handcrafted plasticine, visible fingerprints in clay, cream studio background, coral yellow and teal palette, soft studio lighting, shallow depth of field. A small clay skeleton frame of boxes and lines assembles itself piece by piece on a table, a clay hand reaches toward it and pauses just before touching, gentle stop motion rhythm, no text, 9:16, 8 seconds"
+          },
+          "used": false
+        }
+      ],
+      "articles": [
+        {
+          "title": "פיגמה: ארבע דרכים שבהן אנחנו עצמנו משתמשים בשרת ה-MCP שלנו",
+          "desc": "איך צוות פיגמה הפנימי משתמש בכלי ה-MCP שלו בעצמו, מעבר לתיעוד השיווקי.",
+          "meta": "Figma Blog · 30.11",
+          "url": "https://www.figma.com/blog/4-ways-were-using-our-mcp-server-at-figma/"
+        },
+        {
+          "title": "פיגמה חוזרת עם Weave: 20 תהליכי AI-native חדשים, DoorDash, Lyft ו-NVIDIA כלקוחות",
+          "desc": "סקירת התהליכים החדשים ושימושי Weave אצל לקוחות גדולים, כולל הדוגמה של NVIDIA שהעלתה סצנת רובוט קולנועית מ-3D נמוך פידליות עד 12K.",
+          "meta": "ITWire",
+          "url": "https://itwire.com/guest-articles/company-news/reintroducing-figma-weave-with-20-new-workflows-for-ai-native-design.html"
+        },
+        {
+          "title": "פיגמה בתוך ChatGPT: מפרומפט לאסט ויזואלי או מצגת בלי לצאת מהצ'אט",
+          "desc": "פיגמה השיקה אפליקציה בתוך ChatGPT שמייצרת ישירות אסטים ומצגות, עוד סימן לאיך גבולות הכלים מיטשטשים.",
+          "meta": "Figma Blog · 30.11",
+          "url": "https://www.figma.com/blog/slides-buzz-figma-app-in-chatgpt/"
+        }
+      ]
+    },
+    {
       "date": "2026-11-29",
       "dateLabel": "יום ראשון, 29 בנובמבר",
       "ideas": [
