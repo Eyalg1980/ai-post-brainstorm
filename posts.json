@@ -1,6 +1,83 @@
 {
   "days": [
     {
+      "date": "2026-12-01",
+      "dateLabel": "יום שלישי, 1 בדצמבר",
+      "ideas": [
+        {
+          "id": "2026-12-01-1",
+          "pillar": "Figma Weave",
+          "color": "#FF6B5E",
+          "me": null,
+          "hook": "אפשר עכשיו לכתוב פרומפט טקסט ולקבל שיידר אמיתי על קנבס פיגמה, לא תמונה שמדמה אפקט אלא חומר ויזואלי שרץ ב-WebGPU.",
+          "angle": "ב-Config 2026 פיגמה הציגה שיידרים כחלק מהדחיפה ל-full-stack creation על אותו קנבס: אפשר לכתוב פרומפט ולקבל אפקט שיידר (dither, pixelate, blur ועוד) שחי ישירות על השכבה, לצד code layers (קוד על הקנבס עם agent) ו-Motion (אנימציה עם פיזיקה אמיתית). כמעט אין על זה תוכן בעברית, וזה בדיוק המקום שבו אני עוצר בשיעור Weave ומראה שהגבול בין 'עיצוב' ל'קוד חי' ממשיך להיעלם.",
+          "why": "זה פיצ'ר שכבר באוויר אבל שקוף לגמרי למי שלא פותח את ה-release notes באנגלית. שווה לתרגם אותו לעברית לפני שמישהו אחר עושה את זה.",
+          "srcUrl": "https://itwire.com/business-it-news/business-software/at-config-2026-figma-introduces-the-intelligent-canvas-for-full-stack-creation",
+          "srcLabel": "ITWire, Figma Config 2026",
+          "srcDate": "26.6",
+          "prompts": {
+            "image": "Flat editorial vector illustration, deep navy #0D1533 background, coral #F7636B and warm yellow #FFE94A accents, thin dashed outlines, generous negative space, no gradients, no text. A single dashed rectangle canvas with a small glowing wand icon above it, a textured shimmering gradient patch blooming outward from the wand tip across part of the canvas, 1:1",
+            "video": "Flat editorial vector illustration, deep navy #0D1533 background, coral #F7636B and warm yellow #FFE94A accents, thin dashed outlines, no gradients, no text. A small glowing wand icon taps a blank dashed canvas rectangle and a shimmering textured gradient effect blooms outward across the surface in real time, continuous smooth motion, no text, 9:16, 8 seconds"
+          },
+          "used": false
+        },
+        {
+          "id": "2026-12-01-2",
+          "pillar": "UX + AI",
+          "color": "#7B61FF",
+          "me": null,
+          "hook": "פורמט: מדריך השוואתי עם מספרים. 44% אמרו שעיצוב חשוב יותר בעידן ה-AI בשנה שעברה. השנה המספר קפץ ל-65%. זה הפוך ממה שכולנו חששנו.",
+          "angle": "הדוח השנתי השלישי של פיגמה על AI, שמבוסס על שלוש שנות נתונים, מראה ש-65% מהמפתחים שנסקרו אומרים שעיצוב חשוב יותר עכשיו, עלייה מ-44% ב-2025. ההנחה הנפוצה הייתה שכלי AI שמייצרים ממשק תוך שניות יצמצמו את הערך של מי שחושב על המבנה מאחורי המסך. הנתונים מראים בדיוק ההפך: ככל שיותר אנשים יכולים לייצר מסך, הערך עובר למי שיודע לשפוט אם המסך הזה נכון.",
+          "why": "זה בדיוק הוויכוח שעולה בכל שיעור כשתלמיד שואל אם AI יחליף מעצבים. עכשיו יש מספר להניח על השולחן במקום תחושת בטן.",
+          "srcUrl": "https://itwire.com/business-it-news/business-software/at-config-2026-figma-introduces-the-intelligent-canvas-for-full-stack-creation",
+          "srcLabel": "ITWire, Figma Config 2026, דוח ה-AI השנתי",
+          "srcDate": "26.6",
+          "prompts": {
+            "image": "Flat editorial vector illustration, deep navy #0D1533 background, coral #F7636B and warm yellow #FFE94A accents, thin dashed outlines, generous negative space, no gradients, no text. Two simple bar shapes side by side, a short coral bar labeled with a faint 44 mark and a tall yellow bar labeled with a faint 65 mark, a small human silhouette icon standing beside the tall bar, 1:1",
+            "video": "Flat editorial vector illustration, deep navy #0D1533 background, coral #F7636B and warm yellow #FFE94A accents, thin dashed outlines, no gradients, no text. A short coral bar grows upward then a taller yellow bar rises beside it even higher, a small human silhouette icon steps into frame and stands proudly next to the tall bar, continuous smooth motion, no text, 9:16, 8 seconds"
+          },
+          "used": false
+        },
+        {
+          "id": "2026-12-01-3",
+          "pillar": "הוראה והכשרה של AI",
+          "color": "#2BB3A3",
+          "me": "מאחורי הקלעים שלך: המשפט שחוזר בכל שיעור על סקילים",
+          "hook": "פרומפט הוא בקשה. סקיל הוא זיכרון. המשפט הזה חוזר אצלי כל שיעור, ודניאל בוארון נתן לו לבוש מדויק בהרצאת האורח שלו בקורס.",
+          "angle": "פרומפט חד פעמי הוא ידני ולא עקבי, תלוי מי כתב אותו ואיך הוא מתואר באותו רגע. סקיל הוא זיכרון מתמשך שמופעל אוטומטית וזהה לכל מי שמשתמש בו בצוות. בוארון נתן בהרצאה שתי דרכים לבנות סקיל: 'תעשה ואז תסכם', כלומר לבצע את המשימה פעמיים בצ'אט, לאהוב את התוצאה ולבקש מקלוד לסכם אותה לקובץ SKILL.md ולבדוק אותו בצ'אט נקי, או 'תתאר ותייצר', כלומר לתאר במילים פשוטות שישה מרכיבים (מטרה, טריגרים, שיטה, הקשר ארגוני, פלט, כלי MCP) ולתת לקלוד לייצר את הקובץ. תיקיית סקיל אחת חייבת לכלול SKILL.md, ואופציונלי references ו-scripts שנטענים רק כשצריך.",
+          "why": "זה בדיוק ההבדל שתלמידים לא רואים עד שמישהו שם להם אותו ביד: לא עוד פרומפט שכותבים כל פעם מחדש, אלא קובץ אחד ששומר את מה שלמדת פעם אחת.",
+          "srcUrl": "https://lab.simplaux.com/jb-weave/",
+          "srcLabel": "חומרי קורס Figma Weave, הרצאת האורח של דניאל בוארון",
+          "srcDate": "11.2026",
+          "prompts": {
+            "image": "Claymation stop-motion style, handcrafted plasticine, visible fingerprints in clay, cream studio background, coral yellow and teal palette, soft studio lighting, shallow depth of field. A small clay hand writing on a sticky note that instantly dissolves, beside it a small clay filing box with one labeled card standing permanently inside it, 1:1",
+            "video": "Claymation stop-motion style, handcrafted plasticine, visible fingerprints in clay, cream studio background, coral yellow and teal palette, soft studio lighting, shallow depth of field. A small clay hand writes on a sticky note and the note crumbles away into dust, then the same hand slides a labeled card into a small clay filing box that stays standing, gentle stop motion rhythm, no text, 9:16, 8 seconds"
+          },
+          "used": false
+        }
+      ],
+      "articles": [
+        {
+          "title": "פיגמה ב-Config 2026: שיידרים, קוד חי על הקנבס ודוח AI שלישי",
+          "desc": "סקירת כל מה שהוצג ב-Config 2026: code layers, Motion עם פיזיקה, שיידרים ב-WebGPU, ודוח AI שמראה שמעצבים חשובים יותר, לא פחות.",
+          "meta": "ITWire · 26.6",
+          "url": "https://itwire.com/business-it-news/business-software/at-config-2026-figma-introduces-the-intelligent-canvas-for-full-stack-creation"
+        },
+        {
+          "title": "Algorithmic Atelier: בריחה מ-AI sludge, vibe coding למנהלי מוצר, עשר תזוזות UX ל-2026",
+          "desc": "ניוזלטר שבועי של UX Collective: איך למנף AI לדרישות מוצר חזקות יותר, ועשר מגמות UX שלא כדאי להתעלם מהן.",
+          "meta": "UX Collective",
+          "url": "https://uxdesign.cc/algorithmic-atelier-escaping-ai-sludge-vibe-code-for-pms-10-ux-shifts-for-2026-75d9d3d72a6c"
+        },
+        {
+          "title": "דייג'סט עיצוב וטכנולוגיה שבועי, Lazarev Agency",
+          "desc": "ריכוז שבועי של חדשות עיצוב וטכנולוגיה, מקור טוב למעקב שוטף אחרי הנוף.",
+          "meta": "Lazarev Agency",
+          "url": "https://www.lazarev.agency/articles/weekly-design-tech-digest-december-29-january-2-2026"
+        }
+      ]
+    },
+    {
       "date": "2026-11-30",
       "dateLabel": "יום שני, 30 בנובמבר",
       "ideas": [
