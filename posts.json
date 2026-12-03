@@ -1,6 +1,83 @@
 {
   "days": [
     {
+      "date": "2026-12-03",
+      "dateLabel": "יום חמישי, 3 בדצמבר",
+      "ideas": [
+        {
+          "id": "2026-12-03-1",
+          "pillar": "Figma Weave",
+          "color": "#FF6B5E",
+          "me": null,
+          "hook": "ברגע שעריכת תמונה ב-AI הפסיקה לעצור אותך באמצע העבודה, השתנה משהו יותר גדול מכפתור אחד.",
+          "angle": "פיגמה הוסיפו אפשרות להריץ כמה עריכות תמונה מבוססות AI בו זמנית מתוך סרגל הכלים, עם מחוון התקדמות לכל עריכה, ולהמשיך לעצב באותו זמן בלי לחכות שהראשונה תיגמר. זה מגיע לצד שינויים נוספים בעמוד ה-Release Notes של פיגמה: תיקיות מקוננות שמחליפות את מבנה הפרויקטים, ו-GPT-5.6 שנכנס לבורר המודלים ב-Figma Make. השינוי הקטן שבאמת מרגישים ביום יום הוא דווקא הראשון, כי הוא מבטל את ההנחה שכלי AI חוסם אותך עד שהוא מסיים.",
+          "why": "כי זה בדיוק מה שמבדיל כלי AI שמרגיש כמו עוזר מכלי שמרגיש כמו תור. ברגע שהוא מפסיק לחסום אותך, ההרגל משתנה: אתה מתחיל להשליך עריכות AI כמו שמשליכים משימות לרקע, לא כמו שעומדים בתור לקופה.",
+          "srcUrl": "https://www.figma.com/release-notes/",
+          "srcLabel": "Figma Release Notes",
+          "srcDate": "3.12",
+          "prompts": {
+            "image": "Flat editorial vector illustration, deep navy #0D1533 background, coral #F7636B and warm yellow #FFE94A accents, thin dashed outlines, generous negative space, no gradients, no text. Three small dashed design frames in a row, each with a tiny circular progress ring at a different stage of completion, a small human silhouette icon actively working inside a fourth separate frame beside them, 1:1",
+            "video": "Flat editorial vector illustration, deep navy #0D1533 background, coral #F7636B and warm yellow #FFE94A accents, thin dashed outlines, generous negative space, no gradients, no text. Three dashed design frames each spin a small circular progress ring at once, while a small human silhouette icon keeps working steadily inside a separate fourth frame beside them, one ring after another quietly turns into a checkmark, continuous smooth motion, no text, 9:16, 8 seconds"
+          },
+          "used": false
+        },
+        {
+          "id": "2026-12-03-2",
+          "pillar": "UX + AI",
+          "color": "#7B61FF",
+          "me": null,
+          "hook": "סורה נסגר. בלי הודעה גדולה, בלי טקס פרידה, פשוט נעלם מהתפריט. קלינג 4.0 ו-וואן 3.0 כבר תופסים את הכיסא שלו.",
+          "angle": "העדכונים האחרונים על נוף מודלי הווידאו הגנרטיבי מספרים סיפור פשוט: קלינג 4.0 יצא לעולם עם קליפים של 30 שניות, שליטה בעד 15 רפרנסים וקיי-פריימים, וכבר הוחלף בכותרות על ידי השילוב של וואן 3.0 וג'מיני אומני פלאש שמוביל היום את טבלאות ההשוואה. בין לבין, OpenAI סגרו את סורה. זה לא חדשות של הרגע הזה, זה תזכורת שקטה על קצב שקל לפספס כי אף אחד לא מכריז עליו בקול.",
+          "why": "זה לא עוד טרנד חולף, זו הסיבה שאני עוקב אחרי זה כל יום במקום להמר על מודל אחד ולבנות עליו תהליך עבודה שלם. המודל שבחרת לפני חודשיים כבר לא המודל המוביל, וזה נכון גם לכלי שאתה מלמד עליו בכיתה.",
+          "srcUrl": "https://for.you.com/topics/text-to-video-models",
+          "srcLabel": "For You, Generative Media",
+          "srcDate": "5.11",
+          "prompts": {
+            "image": "Flat editorial vector illustration, deep navy #0D1533 background, coral #F7636B and warm yellow #FFE94A accents, thin dashed outlines, generous negative space, no gradients, no text. One dim fading star icon on the left beside an empty throne outline, two small glowing star icons standing together on a second throne outline on the right, 1:1",
+            "video": "Flat editorial vector illustration, deep navy #0D1533 background, coral #F7636B and warm yellow #FFE94A accents, thin dashed outlines, generous negative space, no gradients, no text. A glowing star icon sitting on a throne outline slowly dims and fades away, while two new star icons rise together and settle onto a second throne outline beside it, continuous smooth motion, no text, 9:16, 8 seconds"
+          },
+          "used": false
+        },
+        {
+          "id": "2026-12-03-3",
+          "pillar": "הוראה והכשרה של AI",
+          "color": "#2BB3A3",
+          "me": "מאחורי הקלעים שלך: ההתנהגות התשיעית מתוך בונוס C",
+          "hook": "אתה לוחץ לייק, הלב מתמלא מיד. אם השרת בעצם נכשל ברקע, הוא מתרוקן שוב שנייה אחר כך. זה כל הרעיון שמאחורי Optimistic UI.",
+          "angle": "פורמט: 10 ההתנהגויות המודרניות בווב, התנהגות תשיעית. Optimistic UI מעדכן את המסך מיד כאילו הפעולה כבר הצליחה, ורק ברקע מוודא מול השרת שזה אמת. כשזה כן: פעולות קטנות והפיכות כמו לייק, סימון וי, גרירת פריט ברשימה. כשזה לא: כל פעולה שעולה כסף או שאי אפשר לבטל, כמו תשלום או מחיקה סופית, שם חובה לחכות לאישור אמיתי. הטעות הנפוצה שחוזרת בכיתה: לעצב את המסך המצליח ולשכוח לגמרי לעצב את מסך החזרה לאחור כשהשרת כושל, אז כשזה קורה בפועל המשתמש נשאר מבולבל מול מסך שמתנהג כאילו שיקר לו.",
+          "why": "זה אחד הרגעים שחוזרים כל מחזור בשיעור הבונוס, כי האינסטינקט של סטודנט הוא תמיד לעצב רק את מסלול ההצלחה ולדלג על מסלול הכישלון, בדיוק המסלול שגורם ל-AI להרגיש אמין או לא אמין בעיני המשתמש.",
+          "srcUrl": "https://lab.simplaux.com/jb45900/",
+          "srcLabel": "חומרי קורס UI/UX 45900, בונוס C",
+          "srcDate": "3.12",
+          "prompts": {
+            "image": "Claymation stop-motion style, handcrafted plasticine, visible fingerprints in clay, cream studio background, coral yellow and teal palette, soft studio lighting, shallow depth of field. A small clay thumb pressing a heart shaped button that fills with color instantly, a tiny clay gear spinning quietly behind the screen, 1:1",
+            "video": "Claymation stop-motion style, handcrafted plasticine, visible fingerprints in clay, cream studio background, coral yellow and teal palette, soft studio lighting, shallow depth of field. A small clay thumb presses a heart shaped button that fills with color instantly, a tiny gear spins behind the screen, then on a second press the heart quietly drains back to empty as the gear shows a small stumble, gentle stop motion rhythm, no text, 9:16, 8 seconds"
+          },
+          "used": false
+        }
+      ],
+      "articles": [
+        {
+          "title": "דף ה-Release Notes של פיגמה: תיקיות מקוננות, GPT-5.6 ועריכות AI מקבילות",
+          "desc": "רשימת העדכונים האחרונים של פיגמה: הרשאות קרדיט AI לאדמינים, תיקיות מקוננות במקום פרויקטים, GPT-5.6 בבורר המודלים של Figma Make, ועריכות AI מקבילות על התמונה.",
+          "meta": "Figma Release Notes",
+          "url": "https://www.figma.com/release-notes/"
+        },
+        {
+          "title": "נוף מודלי הווידאו הגנרטיבי זז מזרחה: קלינג 4.0 ו-וואן 3.0 מובילים אחרי סגירת סורה",
+          "desc": "סיכום שוטף של שינויי נוף מודלי הווידאו, כולל קלינג 4.0 הגלובלי, וואן 3.0 וג'מיני אומני פלאש מובילים בנצ'מארקים, וסגירת סורה של OpenAI.",
+          "meta": "For You, Generative Media",
+          "url": "https://for.you.com/topics/text-to-video-models"
+        },
+        {
+          "title": "מעקב שחרור מודלי וידאו AI ל-2026",
+          "desc": "רשימה שוטפת של תאריכי השקה וגישה לכל מודלי הווידאו הגנרטיביים המרכזיים שיצאו ב-2026, שימושי למעקב מתמשך אחרי הנוף.",
+          "meta": "Magic Hour",
+          "url": "https://magichour.ai/blog/ai-video-model-release-tracker-2026"
+        }
+      ]
+    },
+    {
       "date": "2026-12-01",
       "dateLabel": "יום שלישי, 1 בדצמבר",
       "ideas": [
